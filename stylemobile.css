@@ -5,8 +5,10 @@
 
 /* Apenas aplica se o ecrã for menor ou igual a 1024px */
 @media screen and (max-width: 1024px) {
-    
-    body { background-color: #14234c; }
+
+    body {
+        background-color: #14234c;
+    }
 
     #portal-wrapper {
         display: flex;
@@ -14,7 +16,8 @@
         width: 100%;
         min-height: 100vh;
         background-color: #14234c;
-        overflow-y: auto; /* Permite rolar a página toda no mobile */
+        overflow-y: auto;
+        /* Permite rolar a página toda no mobile */
     }
 
     /* 1. TOPBAR (Cabecalho Azul com Botão de Sair) */
@@ -27,7 +30,11 @@
         height: auto;
     }
 
-    #topbar-title { display: none; } /* Oculta o título "Dashboard" no mobile */
+    #topbar-title {
+        display: none;
+    }
+
+    /* Oculta o título "Dashboard" no mobile */
 
     .topbar-right {
         display: flex;
@@ -41,12 +48,18 @@
         font-weight: 700;
         color: white;
     }
-    .user-name::before { content: "Olá, "; font-weight: 400; opacity: 0.8; }
+
+    .user-name::before {
+        content: "Olá, ";
+        font-weight: 400;
+        opacity: 0.8;
+    }
 
     .btn-menu {
         background: transparent;
         border: none;
-        color: #ef4444; /* Vermelho para dar destaque ao Sair */
+        color: #ef4444;
+        /* Vermelho para dar destaque ao Sair */
         display: flex;
         align-items: center;
         justify-content: center;
@@ -63,7 +76,8 @@
         flex-direction: column;
         align-items: center;
         box-shadow: none;
-        height: auto; /* Remove a altura fixa de 100vh do desktop */
+        height: auto;
+        /* Remove a altura fixa de 100vh do desktop */
         border-right: none;
     }
 
@@ -81,8 +95,18 @@
         align-items: center;
         flex-shrink: 0;
     }
-    .sidebar-logo { width: 120px; height: auto; transform: none !important; }
-    .sidebar-title { display: none; } /* Oculta o texto da logo no mobile */
+
+    .sidebar-logo {
+        width: 120px;
+        height: auto;
+        transform: none !important;
+    }
+
+    .sidebar-title {
+        display: none;
+    }
+
+    /* Oculta o texto da logo no mobile */
 
     .btn-logout-mobile {
         position: absolute;
@@ -101,9 +125,11 @@
         cursor: pointer;
         transition: background 0.2s, transform 0.1s;
     }
+
     .btn-logout-mobile .material-icons {
         font-size: 18px;
     }
+
     .btn-logout-mobile:active {
         background: rgba(239, 68, 68, 0.25);
         transform: scale(0.97);
@@ -123,8 +149,9 @@
         gap: 15px;
         padding: 30px 20px 40px 20px;
         margin: 0;
-        box-shadow: 0 -5px 20px rgba(0,0,0,0.1);
-        overflow: visible; /* Garante que os cartões não são cortados */
+        box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.1);
+        overflow: visible;
+        /* Garante que os cartões não são cortados */
     }
 
     /* Oculta os itens Home e Configurações (Apenas para Desktop) */
@@ -142,17 +169,28 @@
         padding: 15px 20px;
         display: flex;
         align-items: center;
-        box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
         border: 1px solid #f3f4f6;
         text-decoration: none;
         color: #333;
-        white-space: normal; /* Permite texto em duas linhas */
+        white-space: normal;
+        /* Permite texto em duas linhas */
     }
 
     /* Oculta a borda branca de seleção do Desktop */
-    .menu-item.active { background: white; color: #333; }
-    .menu-item.active::before { display: none; }
-    .menu-item:hover { background: white; color: #333; }
+    .menu-item.active {
+        background: white;
+        color: #333;
+    }
+
+    .menu-item.active::before {
+        display: none;
+    }
+
+    .menu-item:hover {
+        background: white;
+        color: #333;
+    }
 
     .menu-item .material-icons {
         background: #14234c;
@@ -168,18 +206,76 @@
         font-size: 15px;
         font-weight: 700;
         color: #14234c;
-        opacity: 1 !important; /* Força visibilidade */
+        opacity: 1 !important;
+        /* Força visibilidade */
         display: flex;
         flex-direction: column;
     }
-    
+
     /* Adiciona sub-textos descritivos via CSS pseudo-elementos (para simular o HTML antigo) */
-    .menu-item:nth-child(2) .menu-text::after { content: "Gestão de Serviços e Garantias"; font-size: 11px; color: #6b7280; font-weight: 400; margin-top: 2px; }
-    .menu-item:nth-child(3) .menu-text::after { content: "Dedetização, Limpeza e Termo"; font-size: 11px; color: #6b7280; font-weight: 400; margin-top: 2px; }
-    .menu-item:nth-child(4) .menu-text::after { content: "Emissão e Gestão Financeira"; font-size: 11px; color: #6b7280; font-weight: 400; margin-top: 2px; }
-    .menu-item:nth-child(5) .menu-text::after { content: "Emissão de Contratos de Serviço"; font-size: 11px; color: #6b7280; font-weight: 400; margin-top: 2px; }
-    .menu-item:nth-child(6) .menu-text::after { content: "Planejamento anual de visitas"; font-size: 11px; color: #6b7280; font-weight: 400; margin-top: 2px; }
-    .menu-item:nth-child(7) .menu-text::after { content: "Registros da execução em campo"; font-size: 11px; color: #6b7280; font-weight: 400; margin-top: 2px; }
+    .menu-item:nth-child(2) .menu-text::after {
+        content: "Gestão de Serviços e Garantias";
+        font-size: 11px;
+        color: #6b7280;
+        font-weight: 400;
+        margin-top: 2px;
+    }
+
+    .menu-item:nth-child(3) .menu-text::after {
+        content: "Dedetização, Limpeza e Termo";
+        font-size: 11px;
+        color: #6b7280;
+        font-weight: 400;
+        margin-top: 2px;
+    }
+
+    .menu-item:nth-child(4) .menu-text::after {
+        content: "Emissão e Gestão Financeira";
+        font-size: 11px;
+        color: #6b7280;
+        font-weight: 400;
+        margin-top: 2px;
+    }
+
+    .menu-item:nth-child(5) .menu-text::after {
+        content: "Propostas e Cotações Comerciais";
+        font-size: 11px;
+        color: #6b7280;
+        font-weight: 400;
+        margin-top: 2px;
+    }
+
+    .menu-item:nth-child(6) .menu-text::after {
+        content: "Emissão de Contratos de Serviço";
+        font-size: 11px;
+        color: #6b7280;
+        font-weight: 400;
+        margin-top: 2px;
+    }
+
+    .menu-item:nth-child(7) .menu-text::after {
+        content: "Planejamento anual de visitas";
+        font-size: 11px;
+        color: #6b7280;
+        font-weight: 400;
+        margin-top: 2px;
+    }
+
+    .menu-item:nth-child(8) .menu-text::after {
+        content: "Registros da execução em campo";
+        font-size: 11px;
+        color: #6b7280;
+        font-weight: 400;
+        margin-top: 2px;
+    }
+
+    .menu-item:nth-child(9) .menu-text::after {
+        content: "Inspeções e Relatórios de RNC";
+        font-size: 11px;
+        color: #6b7280;
+        font-weight: 400;
+        margin-top: 2px;
+    }
 
     /* 4. ÁREA DE DASHBOARD E CONTEÚDO (Esconde no Mobile) */
     #main-content {
