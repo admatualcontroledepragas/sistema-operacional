@@ -46,6 +46,9 @@ body {
 .filtros-card {
     padding: 15px;
 }
+#view-historico .titulo-historico-card {
+    display: none !important;
+}
 .filter-buttons-container { 
     flex-direction: column; 
     gap: 10px; 
