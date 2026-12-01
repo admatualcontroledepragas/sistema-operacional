@@ -6,23 +6,26 @@
 /* 1. VARIÁVEIS GLOBAIS DE TEMA */
 :root {
     /* Cores Fixas (Sidebar e Topbar) */
-    --sidebar-bg: #14234c; /* Azul corporativo escuro */
+    --sidebar-bg: #14234c;
+    /* Azul corporativo escuro */
     --sidebar-hover: #1e3a6a;
     --sidebar-text: #e2e8f0;
     --sidebar-active: #ffffff;
-    
+
     /* Cores Dinâmicas (Controladas pelo JavaScript para o Fundo) */
-    --bg-main: #172c4c; /* Padrão (Azul Atual) */
-    --bg-card-skeleton: rgba(255, 255, 255, 0.05); /* Padrão opaco para fundos escuros */
-    
+    --bg-main: #172c4c;
+    /* Padrão (Azul Atual) */
+    --bg-card-skeleton: rgba(255, 255, 255, 0.05);
+    /* Padrão opaco para fundos escuros */
+
     --text-main: #ffffff;
     --text-muted: #94a3b8;
-    
+
     /* Medidas */
     --sidebar-width-collapsed: 70px;
     --sidebar-width-expanded: 240px;
     --topbar-height: 70px;
-    
+
     /* Transições */
     --transition-speed: 0.3s;
 }
@@ -34,18 +37,21 @@ body[data-tema="azul"] {
     --text-main: #ffffff;
     --text-muted: #94a3b8;
 }
+
 body[data-tema="escuro"] {
     --bg-main: #111827;
     --bg-card-skeleton: #1f2937;
     --text-main: #f9fafb;
     --text-muted: #9ca3af;
 }
+
 body[data-tema="claro"] {
     --bg-main: #f3f4f6;
     --bg-card-skeleton: #e5e7eb;
     --text-main: #111827;
     --text-muted: #6b7280;
 }
+
 body[data-tema="branco"] {
     --bg-main: #ffffff;
     --bg-card-skeleton: #f3f4f6;
@@ -102,6 +108,7 @@ body[data-tema="branco"] {
     height: auto;
     transition: width var(--transition-speed), transform var(--transition-speed);
 }
+
 .sidebar:hover .sidebar-logo {
     width: 90px;
     transform: translateY(-5px);
@@ -115,8 +122,10 @@ body[data-tema="branco"] {
     opacity: 0;
     transform: translateY(10px);
     transition: opacity 0.2s, transform 0.2s;
-    pointer-events: none; /* Impede que atrapalhe o clique */
+    pointer-events: none;
+    /* Impede que atrapalhe o clique */
 }
+
 .sidebar:hover .sidebar-title {
     opacity: 1;
     transform: translateY(0);
@@ -136,12 +145,15 @@ body[data-tema="branco"] {
 }
 
 /* Esconder barra de rolagem mas permitir scroll */
-.sidebar-menu::-webkit-scrollbar { width: 0; }
+.sidebar-menu::-webkit-scrollbar {
+    width: 0;
+}
 
 .menu-item {
     display: flex;
     align-items: center;
-    padding: 15px 23px; /* Alinhamento do ícone quando encolhido */
+    padding: 15px 23px;
+    /* Alinhamento do ícone quando encolhido */
     color: var(--sidebar-text);
     cursor: pointer;
     transition: background var(--transition-speed), color 0.2s;
@@ -149,7 +161,8 @@ body[data-tema="branco"] {
     position: relative;
 }
 
-.menu-item:hover, .menu-item.active {
+.menu-item:hover,
+.menu-item.active {
     background-color: var(--sidebar-hover);
     color: var(--sidebar-active);
 }
@@ -166,14 +179,16 @@ body[data-tema="branco"] {
 
 .menu-item .material-icons {
     font-size: 22px;
-    min-width: 24px; /* Garante que o ícone ocupa o espaço exato */
+    min-width: 24px;
+    /* Garante que o ícone ocupa o espaço exato */
     margin-right: 20px;
 }
 
 .menu-text {
     font-size: 14px;
     font-weight: 500;
-    opacity: 0; /* Invisível quando encolhido */
+    opacity: 0;
+    /* Invisível quando encolhido */
     transition: opacity 0.2s;
 }
 
@@ -241,19 +256,23 @@ body[data-tema="branco"] {
     font-weight: 600;
     transition: background 0.2s, color 0.2s, border-color 0.2s;
 }
+
 .btn-menu .material-icons {
     font-size: 18px;
 }
+
 .btn-menu:hover {
     background: rgba(239, 68, 68, 0.15);
     border-color: rgba(239, 68, 68, 0.4);
     color: #ef4444;
 }
+
 body[data-tema="claro"] .btn-menu,
 body[data-tema="branco"] .btn-menu {
     background: rgba(0, 0, 0, 0.04);
     border-color: rgba(0, 0, 0, 0.12);
 }
+
 body[data-tema="claro"] .btn-menu:hover,
 body[data-tema="branco"] .btn-menu:hover {
     background: rgba(239, 68, 68, 0.1);
@@ -274,10 +293,22 @@ body[data-tema="branco"] .btn-menu:hover {
     display: none;
     animation: fadeIn 0.4s ease;
 }
+
 .view-section.active {
     display: block;
 }
-@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
 
 /* Aviso "Em Desenvolvimento" */
 .development-notice {
@@ -288,15 +319,19 @@ body[data-tema="branco"] .btn-menu:hover {
     border-radius: 12px;
     border: 1px dashed rgba(255, 255, 255, 0.2);
 }
+
 .development-notice .material-icons {
     font-size: 32px;
-    color: #f59e0b; /* Amarelo/Laranja de alerta */
+    color: #f59e0b;
+    /* Amarelo/Laranja de alerta */
     margin-bottom: 10px;
 }
+
 .development-notice h3 {
     margin-bottom: 5px;
     color: var(--text-main);
 }
+
 .development-notice p {
     font-size: 14px;
     color: var(--text-muted);
@@ -322,12 +357,29 @@ body[data-tema="branco"] .btn-menu:hover {
 }
 
 /* Alturas dos Cartões Fantasmas para criar a grelha assimétrica */
-.card-tall { height: 280px; }
-.card-wide { height: 180px; }
-.card-square { height: 220px; }
-.card-wide-bottom { height: 240px; }
-.card-small { height: 160px; }
-.card-medium { height: 300px; }
+.card-tall {
+    height: 280px;
+}
+
+.card-wide {
+    height: 180px;
+}
+
+.card-square {
+    height: 220px;
+}
+
+.card-wide-bottom {
+    height: 240px;
+}
+
+.card-small {
+    height: 160px;
+}
+
+.card-medium {
+    height: 300px;
+}
 
 /* =========================================
    5. TELA DE CONFIGURAÇÕES (Temas)
@@ -339,11 +391,13 @@ body[data-tema="branco"] .btn-menu:hover {
     max-width: 700px;
     margin: 0 auto;
 }
+
 .config-card h3 {
     font-size: 20px;
     margin-bottom: 5px;
     color: var(--text-main);
 }
+
 .config-card p {
     font-size: 14px;
     color: var(--text-muted);
@@ -364,15 +418,18 @@ body[data-tema="branco"] .btn-menu:hover {
     cursor: pointer;
     transition: transform 0.2s;
 }
+
 .tema-box:hover {
     transform: translateY(-5px);
 }
+
 .tema-cor {
     width: 100%;
     height: 100px;
     border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
+
 .tema-box span {
     font-size: 14px;
     font-weight: 600;
