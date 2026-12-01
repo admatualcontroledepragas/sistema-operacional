@@ -5,14 +5,16 @@
 
 /* 1. INTEGRAÇÃO COM O IFRAME (Fundo Transparente e Sem Barra Visível) */
 body {
-    padding: 0 !important; 
-    background-color: transparent !important; /* Herda a cor do Portal */
-    overflow-y: auto !important; /* Permite rolar a página com o rato */
+    padding: 0 !important;
+    background-color: transparent !important;
+    /* Herda a cor do Portal */
+    overflow-y: auto !important;
+    /* Permite rolar a página com o rato */
     overflow-x: hidden !important;
-    
+
     /* Oculta a barra no Firefox e Edge antigo */
-    scrollbar-width: none !important; 
-    -ms-overflow-style: none !important; 
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
 }
 
 /* Oculta a barra no Chrome, Safari e novo Edge */
@@ -24,9 +26,10 @@ body {
 
 #app-container {
     width: 100%;
-    max-width: 100% !important; 
+    max-width: 100% !important;
     margin: 0;
-    padding-bottom: 50px; /* Espaço extra no fundo */
+    padding-bottom: 50px;
+    /* Espaço extra no fundo */
 }
 
 /* 2. NAVBAR (Ocultada no Desktop pois o Portal já tem a sua) */
@@ -38,7 +41,7 @@ body {
 .content {
     max-width: 1200px !important;
     margin: 0 auto;
-    padding: 20px; 
+    padding: 20px;
 }
 
 /* =======================================================
@@ -46,14 +49,14 @@ body {
    ======================================================= */
 /* Acompanha a largura total do ecrã e mantém o espaço inferior */
 .dash-tabs {
-    margin-bottom: 25px !important; 
+    margin-bottom: 25px !important;
     width: 100%;
     max-width: none;
 }
 
 /* 4. DASHBOARD E MÉTRICAS (Alinhamento em Linha) */
 .metrics-container {
-    display: flex; 
+    display: flex;
     width: 100%;
     margin-bottom: 35px;
 }
@@ -61,15 +64,16 @@ body {
 .card-metric {
     flex: 1;
     padding: 30px;
-    transition: transform 0.2s, box-shadow 0.2s; 
+    transition: transform 0.2s, box-shadow 0.2s;
     display: flex;
     flex-direction: column;
-    justify-content: center; 
-    align-items: flex-start; 
+    justify-content: center;
+    align-items: flex-start;
 }
+
 .card-metric:hover {
-    transform: translateY(-2px); 
-    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
 }
 
 /* 5. BARRA DE AÇÕES DO DASHBOARD */
@@ -80,8 +84,9 @@ body {
     gap: 15px;
     margin-bottom: 25px;
 }
+
 .btn-action {
-    min-width: 180px; 
+    min-width: 180px;
 }
 
 /* 6. FORMULÁRIOS E CARTÕES DE FILTRO */
@@ -94,14 +99,32 @@ body {
 
 .filtros-card {
     padding: 30px;
-    width: 100%; 
-    max-width: none; 
-    margin: 0 0 25px 0 !important; 
+    width: 100%;
+    max-width: none;
+    margin: 0 0 25px 0 !important;
+}
+
+/* Cabeçalho do Histórico no Desktop: botão Voltar à direita e título preto centralizado dentro do card da tabela */
+#view-historico .historico-top-bar {
+    justify-content: flex-end !important;
+}
+
+#view-historico .titulo-historico-mobile {
+    display: none !important;
+}
+
+#view-historico .table-container .titulo-historico-card {
+    display: block !important;
+    text-align: center;
+    margin: 0 0 20px 0;
+    font-size: 20px;
+    font-weight: 700;
+    color: #111827 !important;
 }
 
 /* No desktop os filtros ficam organizados em 3 colunas elegantes */
 .filtros-card .form-grid {
-    grid-template-columns: repeat(3, 1fr) !important; 
+    grid-template-columns: repeat(3, 1fr) !important;
 }
 
 /* 7. TABELAS E CENTRALIZAÇÃO DAS AÇÕES */
@@ -113,25 +136,26 @@ body {
 .styled-table tbody tr {
     transition: background-color 0.2s;
 }
+
 .styled-table tbody tr:hover {
-    background-color: #f8fafc; 
+    background-color: #f8fafc;
 }
 
 /* Centraliza a célula de Ações e a de Docs (as duas últimas colunas) */
 /* ATENÇÃO: O :not([colspan]) previne que a linha de "Carregando" seja espremida! */
-.styled-table th:nth-last-child(1), 
+.styled-table th:nth-last-child(1),
 .styled-table td:nth-last-child(1):not([colspan]) {
-    text-align: center !important; 
-    vertical-align: middle !important; 
-    width: 120px !important; 
+    text-align: center !important;
+    vertical-align: middle !important;
+    width: 120px !important;
     min-width: 120px !important;
 }
 
-.styled-table th:nth-last-child(2), 
+.styled-table th:nth-last-child(2),
 .styled-table td:nth-last-child(2):not([colspan]) {
-    text-align: center !important; 
-    vertical-align: middle !important; 
-    width: 120px !important; 
+    text-align: center !important;
+    vertical-align: middle !important;
+    width: 120px !important;
     min-width: 120px !important;
 }
 
@@ -140,9 +164,10 @@ body {
 .styled-table td .actions {
     display: flex !important;
     flex-direction: row !important;
-    justify-content: center !important; 
+    justify-content: center !important;
     align-items: center !important;
-    flex-wrap: nowrap !important; /* MÁGICA: Proíbe estritamente a quebra de linha */
+    flex-wrap: nowrap !important;
+    /* MÁGICA: Proíbe estritamente a quebra de linha */
     height: 100% !important;
     gap: 10px !important;
     margin: 0 !important;
