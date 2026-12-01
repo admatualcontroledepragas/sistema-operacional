@@ -1,4 +1,4 @@
-const CACHE_NAME = 'portal-atual-v102'; // Versão atualizada com módulo Orçamentos
+const CACHE_NAME = 'portal-atual-v103'; // Versão atualizada com módulo Não Conformidade
 
 const urlsToCache = [
   // Ficheiros da Raiz (Portal)
@@ -6,7 +6,7 @@ const urlsToCache = [
   './index.html',
   './manifest.json',
   './logo.png',
-  
+
   // Módulo: Recibos
   './recibos/index.html',
   './recibos/stylebase.css',
@@ -29,7 +29,7 @@ const urlsToCache = [
   './comunicados/stylemobile.css',
   './comunicados/styledesktop.css',
   './comunicados/script.js',
-  
+
   // Módulo: Orçamentos (NOVO)
   './orcamentos/index.html',
   './orcamentos/stylebase.css',
@@ -56,7 +56,13 @@ const urlsToCache = [
   './cronogramas/stylebase.css',
   './cronogramas/stylemobile.css',
   './cronogramas/styledesktop.css',
-  './cronogramas/script.js'
+  './cronogramas/script.js',
+
+  // Módulo: Não Conformidade
+  './conformidade/index.html',
+  './conformidade/stylebase.css',
+  './conformidade/stylemobile.css',
+  './conformidade/script.js'
 ];
 
 // Instalação do Service Worker e ativação imediata
